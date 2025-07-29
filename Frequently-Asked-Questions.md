@@ -12,3 +12,8 @@ If you'd like me to prioritize a specific version, please [open a discussion thr
 ### Will you make a version for Forge?
 I'd like to port to Forge sometime, and it's not hard to, but I'm focusing on other things with the mod as of now. <br/>
 If you'd like, please [open a discussion thread](https://github.com/FlooferLand/ttvoice-mod/discussions/new?category=port-the-mod)
+
+
+***
+
+_Feel free to [ask me anything I might've missed in the discussions tab](https://github.com/FlooferLand/ttvoice-mod/discussions/new?category=question) and it will be added here_

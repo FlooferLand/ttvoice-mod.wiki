@@ -1,4 +1,5 @@
 This mod can send its speech data over to your Figura avatar!
+
 Here is example code from my own avatar:
 
 ```lua
@@ -39,7 +40,7 @@ if client.isModLoaded("ttvoice") and host:isHost() then
 end
 
 
--- If this value ever increases, there is a potentially avatar-breaking change
--- Use this feature to disable your avatar's speaking system if the value isn't expected, so your avatar doesn't break
-print(ttvoice.apiVersion)
+-- If this value ever increases, there is a likely avatar-breaking change
+-- You can use this to disable the ttvoice-powered part of your avatar if the returned value is above a number you expect
+print(ttvoice:getApiVersion())
 ```
